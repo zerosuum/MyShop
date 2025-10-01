@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">MyShop</string>
+    <string name="homeFragment">Home View</string>
+    <string name="carteFragment">Cart</string>
+    <string name="ProfileFragment">Profile</string>
+
+    <string name="btn_buy">Beli Sekarang</string>
+    <string name="hint_address">Alamat</string>
+
+    <string name="profile_title">Profil</string>
+    <string name="edit_profile_title">Ubah Profil</string>
+    <string name="label_name">Nama</string>
+    <string name="label_nim">NIM</string>
+    <string name="label_province">Provinsi</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_change_photo">Ganti Foto</string>
+
+    <!-- Spinner values -->
+    <string-array name="provinces">
+        <item>Aceh</item>
+        <item>Sumatera Utara</item>
+        <item>Sumatera Barat</item>
+        <item>Riau</item>
+        <item>Jambi</item>
+        <item>Sumatera Selatan</item>
+        <item>Bengkulu</item>
+        <item>Lampung</item>
+        <item>Kep. Bangka Belitung</item>
+        <item>Kep. Riau</item>
+        <item>DKI Jakarta</item>
+        <item>Jawa Barat</item>
+        <item>Jawa Tengah</item>
+        <item>DI Yogyakarta</item>
+        <item>Jawa Timur</item>
+        <item>Banten</item>
+        <item>Bali</item>
+        <item>Nusa Tenggara Barat</item>
+        <item>Nusa Tenggara Timur</item>
+        <item>Kalimantan Barat</item>
+        <item>Kalimantan Tengah</item>
+        <item>Kalimantan Selatan</item>
+        <item>Kalimantan Timur</item>
+        <item>Kalimantan Utara</item>
+        <item>Sulawesi Utara</item>
+        <item>Sulawesi Tengah</item>
+        <item>Sulawesi Selatan</item>
+        <item>Sulawesi Tenggara</item>
+        <item>Gorontalo</item>
+        <item>Sulawesi Barat</item>
+        <item>Maluku</item>
+        <item>Maluku Utara</item>
+        <item>Papua Barat</item>
+        <item>Papua</item>
+        <item>Papua Tengah</item>
+        <item>Papua Pegunungan</item>
+        <item>Papua Selatan</item>
+        <item>Papua Barat Daya</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
